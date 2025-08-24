@@ -1,0 +1,5 @@
+Hello, how is it going?
+
+Im Glória and this repositorie is for document my evolution on learning how to use Git and Github tools
+
+feel free to comment and contribute with me on this journey ;)
